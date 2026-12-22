@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>RootNode Live</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/viewer.css" />
+  </head>
+  <body>
+    <header>
+      <span id="status" role="status" data-state="connecting">Connecting</span>
+      <nav id="files" aria-label="Open files"></nav>
+      <button id="follow" type="button" aria-pressed="true">Following</button>
+    </header>
+    <main>
+      <div id="editor"></div>
+      <p id="notice"></p>
+    </main>
+    <script src="/vs/loader.js"></script>
+    <script src="/viewer.js"></script>
+  </body>
+</html>

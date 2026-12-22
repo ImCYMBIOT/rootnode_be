@@ -1,0 +1,19 @@
+{
+  "name": "rootnode-live-relay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Relays live code edits from one host to many read-only viewers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "bench": "node bench.js"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "compression": "^1.8.0",
+    "express": "^5.1.0",
+    "monaco-editor": "0.52.2",
+    "ws": "^8.18.1"
+  }
+}

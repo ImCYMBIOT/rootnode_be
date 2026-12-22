@@ -1,0 +1,39 @@
+{
+  "name": "rootnode-live",
+  "displayName": "RootNode Live",
+  "description": "Stream your code, not your screen. Viewers follow along in a browser.",
+  "version": "0.1.0",
+  "publisher": "rootnode",
+  "private": true,
+  "license": "ISC",
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      { "command": "rootnodeLive.start", "title": "Start Streaming", "category": "RootNode Live" },
+      { "command": "rootnodeLive.stop", "title": "Stop Streaming", "category": "RootNode Live" },
+      { "command": "rootnodeLive.copyLink", "title": "Copy Viewer Link", "category": "RootNode Live" }
+    ],
+    "configuration": {
+      "title": "RootNode Live",
+      "properties": {
+        "rootnodeLive.relayUrl": {
+          "type": "string",
+          "default": "http://localhost:4000",
+          "scope": "machine",
+          "description": "Address of the relay. Viewers open links on this address, so it must be reachable by them."
+        },
+        "rootnodeLive.relayToken": {
+          "type": "string",
+          "default": "",
+          "scope": "machine",
+          "description": "Token for relays started with RELAY_TOKEN."
+        }
+      }
+    }
+  },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dependencies": { "ws": "^8.18.1" }
+}
